@@ -1,9 +1,3 @@
-#!/usr/bin/env python
-# coding: utf-8
-
-# In[3]:
-
-
 class WeatherRecord:
     def __init__(self, date, city, temperature):
         self.date = date
@@ -92,13 +86,6 @@ print("Sparse Representation:", storage.handle_sparse_data())
 print("Complexity Analysis:", storage.analyze_complexity())
 
 
-# In[ ]:
-
-
-
-
-
-# In[ ]:
 
 
 
